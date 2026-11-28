@@ -216,7 +216,7 @@ private:
         std::string failReason;
         bool passed = filterHardRules(tick, failReason);
         auto t1 = std::chrono::steady_clock::now();
-        long long latencyUs = std::max(1LL, std::chrono::duration_cast<std::chrono::microseconds>(t1 - t0).count());
+        long long latencyUs = std::max<long long>(1LL, std::chrono::duration_cast<std::chrono::microseconds>(t1 - t0).count());
 
         riskGuard(latencyUs);
 
