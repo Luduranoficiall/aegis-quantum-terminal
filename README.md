@@ -33,7 +33,7 @@ Nove pares acompanhados pelo motor: SOL/USDC, INJ/USDT, JUP/USDC, PENDLE/USDT, A
 
 - `engine/aegis_quantum_terminal.cpp`: o motor completo, em um único arquivo C++20.
 - `Makefile`: alvos para compilar, executar e limpar o binário.
-- `dist/`: saída compilada da interface web do terminal, gerada por build. Não é o código fonte da interface.
+- A interface web histórica do terminal, feita em React e TypeScript, foi preservada na branch `web-frontend` deste repositório. A branch principal contém somente o motor em C++20 puro.
 
 ## Como compilar e rodar
 
