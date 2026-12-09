@@ -1,2 +1,6 @@
+# Binario gerado pelo make
 engine/aegis_terminal
-engine/aegis_terminal
+
+# Frontend web historico, preservado na branch web-frontend
+node_modules/
+dist/
